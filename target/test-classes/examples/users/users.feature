@@ -16,7 +16,6 @@ Feature: Automatizar el backend de Pet Store
     And match response.name == 'Max'
     And match response.status == 'available'
     * def idPet = response.id
-    And print idPet
 
 
   @TEST-2 @happypath
